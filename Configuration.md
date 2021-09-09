@@ -96,3 +96,44 @@ All properties within the meta area are used specifically in the meta section of
 #### description
 
 Currently this description is used on _most_ pages. In the future, we may add the ability to configure per-page descriptions from within the configuration. Currently, you'll need to modify the page headers directly.
+
+
+### search
+
+The properties here affect the configuration for the search area on the home page.
+
+#### title
+
+This is the title displayed above the main search input.
+
+#### label
+
+This is the label for the main search input.
+
+#### subtitle
+
+This is the subtitle that goes below the location input.
+
+#### subtitleUrlText
+
+This is an optional text/url that goes at the end of the subtitle.
+
+#### subtitleUrl
+
+This is the an optional url for the subtitleUrlText.
+
+### alertSearch
+
+These properties are used for the alert container that shows below the search box on the home page. If these properties are left blank, this container will be hidden.
+
+#### text
+
+This is the text to be displayed in the alert.
+
+#### buttonText
+
+This is the text to be displayed on the button that follows the alert's text.
+
+#### url
+
+This is the URL where the button will take you when clicked on.
