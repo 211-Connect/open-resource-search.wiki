@@ -250,9 +250,9 @@ Within the public folder, located at the root of the project are the images need
 
   * This is the map pin used on the Google Map component. You can replace this with your own map pin, or modify the existing one to use your branding/colors.
 
-## Default Search Suggestions
+## Search Suggestions
 
-Located in the data folder is a `suggestions.json` file. This file is used for providing the default suggestions that a user sees when they click on the search box. The fields required for each suggestion are the following:
+Located in the `data` folder is a `suggestions.json` file. This file is used for providing the default suggestions that a user sees when they click on the search box. The fields required for each suggestion are the following:
 
 ### objectID
 
@@ -265,3 +265,27 @@ This is the text that will show for this suggestion within the dropdown list.
 ### taxonomies
 
 This is a comma delimited list of taxonomies to be used for this search.
+
+## Categories
+
+The categories that you see on the home page come from the `categories.json` file that is located in the `data` folder. The format you see is the required format for all of your categories.
+
+### categoryName
+
+This is the title displayed for the categories
+
+### categoryImage
+
+This is the url for the image to be used for the category. In our example, we have them formatted as `/training.svg` which will fetch the image from the public folder within our application.
+
+### categories
+
+This is an array of categories that will be listed under the category name. They have two required fields.
+
+#### name
+
+This is the text displayed
+
+#### id
+
+This is the taxonomy (or comma delimited list of taxonomies) used to build the URL for where the category will take you when clicked on.
