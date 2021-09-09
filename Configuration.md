@@ -1,23 +1,3 @@
-## assets
-
-Within the public folder, located at the root of the project are the images needed for the application. The primary ones that you should replace to add your own branding are the following.
-
-* hero.jpg
-
-  * This is the main hero image that displays on the home page behind the search box.
-
-* logo.png
-
-  * This is your logo/branding that will be displayed on the left of the navigation bar.
-
-* favicon.ico
-
-  * This is your favicon that is displayed in your browser's tab and in various other places around the web.
-
-* pin.svg
-
-  * This is the map pin used on the Google Map component. You can replace this with your own map pin, or modify the existing one to use your branding/colors.
-
 ## app.config.json
 
 The `app.config.json` file located at the root of the project, includes all the current available configurations and has some values by default. We've created this file as a convenience for managing app specific settings, however, we fallback to checking for environment variables if any of the values in this file are empty strings, or removed.
@@ -249,3 +229,39 @@ The success color used through the application. Generally this is some shade of 
 #### borderRadius
 
 The border radius to be used on inputs, boxes, buttons, etc.
+
+## assets
+
+Within the public folder, located at the root of the project are the images needed for the application. The primary ones that you should replace to add your own branding are the following.
+
+* hero.jpg
+
+  * This is the main hero image that displays on the home page behind the search box.
+
+* logo.png
+
+  * This is your logo/branding that will be displayed on the left of the navigation bar.
+
+* favicon.ico
+
+  * This is your favicon that is displayed in your browser's tab and in various other places around the web.
+
+* pin.svg
+
+  * This is the map pin used on the Google Map component. You can replace this with your own map pin, or modify the existing one to use your branding/colors.
+
+## Default Search Suggestions
+
+Located in the data folder is a `suggestions.json` file. This file is used for providing the default suggestions that a user sees when they click on the search box. The fields required for each suggestion are the following:
+
+### objectID
+
+This is a unique identifier for the given suggestion. There isn't anything special about this, other than it needs to be unique across all your suggestions. In the case of the default suggestions we provide, we just use a v4 UUID.
+
+### term
+
+This is the text that will show for this suggestion within the dropdown list.
+
+### taxonomies
+
+This is a comma delimited list of taxonomies to be used for this search.
