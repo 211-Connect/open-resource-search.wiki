@@ -1,3 +1,23 @@
+## assets
+
+Within the public folder, located at the root of the project are the images needed for the application. The primary ones that you should replace to add your own branding are the following.
+
+* hero.jpg
+
+  * This is the main hero image that displays on the home page behind the search box.
+
+* logo.png
+
+  * This is your logo/branding that will be displayed on the left of the navigation bar.
+
+* favicon.ico
+
+  * This is your favicon that is displayed in your browser's tab and in various other places around the web.
+
+* pin.svg
+
+  * This is the map pin used on the Google Map component. You can replace this with your own map pin, or modify the existing one to use your branding/colors.
+
 ## app.config.json
 
 The `app.config.json` file located at the root of the project, includes all the current available configurations and has some values by default. We've created this file as a convenience for managing app specific settings, however, we fallback to checking for environment variables if any of the values in this file are empty strings, or removed.
