@@ -63,4 +63,36 @@ Environment variables for each of these are prepended with `NEXT_PUBLIC_` (requi
 
 ### apiUrl
 
-Test
+This is the URL where you are hosting [open-resource-api](https://github.com/211-Connect/open-resource-api). It is formatted as `https://www.your-api.com`. Do not include a trailing slash.
+
+### brandName
+
+This is your company name/branding for the web application.
+
+### homeUrl
+
+This is the URL for a `Back to home` link that appears in the navigation bar. It is hidden if no url is provided. This has been used by us primarily to link back a website homepage. For example, this app may be on `search.your-website.com`, but you want people to easily be able to navigate back to `your-website.com`.
+
+### publicUrl
+
+This is formatted the same as the apiUrl, however this URL is used for the open graph image url. This would be the base address of where this application is hosted (i.e. https://search.your-website.com).
+
+### feedbackUrl
+
+For our deployments, we generally have a button that floats on the side of the screen for users to submit feedback about the application. We don't have a feedback form built in, but instead link to a different website. You can provide a url here if you'd like to take advantage of this, or simply leave it out and it will be hidden.
+
+### contactEmail
+
+This email address will be used in various places around the web application. One example of this is within the auto-generated privacy policy page. This privacy policy covers the basics of the core application, however it is up to you to modify this if you make changes to the codebase.
+
+### contactNumber
+
+This is a stub currently and not in use. We have plans for this in the future.
+
+### meta
+
+All properties within the meta area are used specifically in the meta section of the header.
+
+#### description
+
+Currently this description is used on _most_ pages. In the future, we may add the ability to configure per-page descriptions from within the configuration. Currently, you'll need to modify the page headers directly.
