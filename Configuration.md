@@ -230,7 +230,7 @@ The success color used through the application. Generally this is some shade of 
 
 The border radius to be used on inputs, boxes, buttons, etc.
 
-## assets
+## Assets
 
 Within the public folder, located at the root of the project are the images needed for the application. The primary ones that you should replace to add your own branding are the following.
 
