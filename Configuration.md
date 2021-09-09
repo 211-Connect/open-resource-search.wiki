@@ -137,3 +137,95 @@ This is the text to be displayed on the button that follows the alert's text.
 #### url
 
 This is the URL where the button will take you when clicked on.
+
+### services
+
+Configurations for different services that we use under the hood go in this section.
+
+#### auth
+
+We are considering alternative authentication solutions in the future, or potentially supporting multiples depending on your chosen one. At this time, however, we only support AWS Cognito.
+
+##### cognito
+
+All AWS Cognito related configurations go here.
+
+###### region
+
+This is the region where your Cognito user pool is located (i.e us-west-2, us-east-1).
+
+###### userPoolId
+
+This is your user pool id. This can be found on the main screen of your Cognito user pool, near the top of the page.
+
+###### clientId
+
+This is your app client id. This can be found under the app clients section and should be one of the only values shown to you.
+
+#### map
+
+We currently use Google Maps as well as their places and geocoding apis. We are considering making a full switch to other more affordable providers, or potentially supporting multiple providers out of the box. For now, all Google Map related configurations are here.
+
+##### google
+
+Google Maps related configurations.
+
+###### apiKey
+
+This is your front-end api key provided for Google Maps and geocoding.
+
+##### center
+
+This is the default center for your map. This is a fallback to keep the map centered on a specific area (i.e. the state of California, Oregon, etc). We also use this to prioritize auto-suggestion of locations nearest to you.
+
+##### lat
+
+Latitude
+
+##### lon
+
+Longitude
+
+### theme
+
+We provide very basic theming out of the box so that you can brand the interface with your own colors, font sizes, and border radius.
+
+#### baseFontSize
+
+This is the base font size used for the HTML element.
+
+#### primaryColor
+
+The primary color used throughout the application.
+
+#### primaryMediumColor
+
+The medium variant of the primary color.
+
+#### primaryLightColor
+
+The light variant of the primary color.
+
+#### secondaryColor
+
+The secondary color used throughout the application.
+
+#### secondaryMediumColor
+
+The medium variant of the secondary color.
+
+#### secondaryLightColor
+
+The light variant of the secondary color.
+
+#### errorColor
+
+The error color used throughout the application. Generally this is some shade of red.
+
+#### successColor
+
+The success color used through the application. Generally this is some shade of green.
+
+#### borderRadius
+
+The border radius to be used on inputs, boxes, buttons, etc.
